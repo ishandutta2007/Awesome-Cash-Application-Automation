@@ -51,6 +51,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 | **[Tesorio](https://www.tesorio.com/)** 🎯 | Cash flow & AR automation platform providing AI cash application, collections prioritization, and DSO forecasting. | Private (Series B) · ~$15M–$25M/yr Rev · ~$100M Valuation | ~$30,000 / year ($2,500 / month) base plan | No free tier; 14-day guided pilot/demo on request |
 | **[Centime](https://www.centime.com/)** 💡 | Cash flow & AR management platform with cash application, collections, and automated payment reconciliation for SMBs. | Private · ~$5M–$10M/yr Rev · ~$40M Valuation | $149 / month ($1,788 / year) starting tier | 14-day free trial (with interactive product tour) |
 | **[Cashbook](https://www.cashbook.com/)** 📒 | High-volume transaction matching, bank statement automated import, remittance capture, and ERP posting for SMBs. | Private · ~$3M–$5M/yr Rev · ~$15M Valuation | €3,000 (~$3,250) one-time or ₹3,499 / year (~$42 / year) | 14-day free trial available |
+| **[FeeGuard](https://feeguard.dev/)** | Real-time monitoring and recovery of silent Stripe Connect fee leaks and fee-configuration discrepancies. | — | — | — |
 
 ---
 
